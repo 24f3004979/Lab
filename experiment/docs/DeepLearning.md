@@ -20,6 +20,7 @@ take them to the same structure to be able to use the linear functions.
 With $\phi(x)$ being the mapping(rbf) to map features to infinite dimensional space for extracting the linear relations, such that we can apply the linear function.
 
 **How to get the mapping $\phi$**
+
 1. Using generic mapping functions
 
     + We can generalize well with training set
@@ -162,7 +163,7 @@ $$
 
 1. Pooling Layer
 
-    Withh pooling we can improve the models overall sensitivity with pixel position through out the network, with simple 3 variant of min, max, average pooling
+    With pooling we can improve the models overall sensitivity with pixel position through out the network, with simple 3 variant of min, max, average pooling
 
 2. Batch normalization
 

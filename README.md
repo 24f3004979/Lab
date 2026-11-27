@@ -1,15 +1,20 @@
 # LAB
 
-A workstation dedicated to explore computation wonders,
-Machine learning combined with Nural network along with we.
+A workspace dedicated for exploring horizon with machine learning. We have dedicated notebooks to learn the fundamentals in one skim with reference reading materials bundeled with hands on experimentation,
+repository also contains fun project notebooks which aims to exploit the ideas into solving a problem.
 
-Contains extensive usage of existing tools,
-built generic tools and learned notebooks
+**Structure**
 
-## Content
+```bash
+.
+└── experiment
+    ├── Apps  # simple application bundle scripts
+    ├── docs # Crisp learning documentation
+    ├── models # trained models
+    ├── notebooks
+       ├── Lib-ref  # simple crisp hands on with target library
+       ├── ProjectSheets  # fun projects 
+       └── WorkFlows  # basic workflow and insights
+```
 
-1. Foundations
-    A basic scim notebook for the foundations with tooling
-
-2. Automated data preprocessing
-    dedicated for vizion core - working experiments
+Aimed for experimentation and joy to learn new things along the way
