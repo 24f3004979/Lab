@@ -3,3 +3,5 @@ media/
 .venv
 .env
 .config
+.jupyter
+__pycache__
