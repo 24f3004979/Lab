@@ -31,3 +31,17 @@ $$
 With non-linear activation function combined with Linear affine transformation neural network can learn patterns from dataset, we would try out with *XOR* problem which cant solved with linear function as perceptron to make its modeling.
 
 
+How neural network is different from perceptrons ?, due to non-linear activation function combined with weighted sum of the input layers, in simple neural network case, the activation function combined with weighted sum makes it the network learning from the input signals to find patterns.
+
+## 1.1 Feed forward neural network 
+
+With multiple computation unit working together for forwarding the input signal through multiple layer of weighted sum and non-linear activation transformation. We can simplify the networks through simple matrix representation.
+
+here $x$ is the input vector and $h$ is the output values from the given hidden layer for the next layer processing. Applying to each of the element of the computed output.
+$$
+h = \sigma(Wx + b)
+$$
+
+TODO: Make the working backpropagation network for the neural MLP unit already present therre.
+
+We can also attempt to build a simple digit based CNN based generator and discriminator such that i would better understand the logic behind the CNN workflow
