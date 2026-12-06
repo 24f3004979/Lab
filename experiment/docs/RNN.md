@@ -57,3 +57,17 @@ For a given unit of neuron, a combination of channels comes into picture, histor
 Detailed mathematical domain needs to be explored in order to understand the details of gradient computation through the back-time-propagating manner in order to understand the gradient update of the RNNs network.
 
 we solve through gradient clipping for the exploding gradient descent, along with truncated back propagation unit for the vanishing gradient condition.
+
+---
+
+## Challenges with training RNN
+
+1. Exploding gradients : With weight matrix eigen values approaching one or near one the weights could explode, due to internal weight sharing mechanism, clipping the gradients with a range through preserving the direction but not the magnitude
+
+2. Vanishing gradients : Gradients being less then one, gradients shrinken exponentially. resulting network wont learn long range dependency of the dataset.model forgets what took place earlier.
+
+## LSTM : Long short term memory
+
++ Fundamental ideas, `gradient flow` creating multiple connection flow for the actual gradient flow in network, the skip connection route we had in `resnet` architechture.
++ Cognitive idea : retaining some portion of previous calculations, new calculation is some old calculation * factor + current calculations. idea of retaining memory.
+
