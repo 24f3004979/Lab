@@ -5,3 +5,6 @@ media/
 .config
 .jupyter
 __pycache__
+.pth
+*.pth
+*.pth
