@@ -1,0 +1,7 @@
+[
+  {"id":"data-preprocessing","title":"Preprocessing dataset","excerpt":"Scaling, transformations, pipelines, and the role of feature representation.","category":"Data Handling","tags":["Preprocessing","sklearn","Pandas"],"source_path":"experiment/docs/DataHandle.md","updated_at":"2026-12-13"},
+  {"id":"deep-feedforward","title":"Deep Feedforward Networks","excerpt":"Non-linear feature maps, gradient-based learning, convolution, and network components.","category":"Neural Networks","tags":["Deep learning","CNN","Foundations"],"source_path":"experiment/docs/DeepLearning.md","updated_at":"2026-12-13"},
+  {"id":"rnn-foundations","title":"Recurrent Neural Networks","excerpt":"Sequence models, recurrent flow, and temporal representation notes.","category":"Sequence Models","tags":["RNN","LSTM","Sequences"],"source_path":"experiment/docs/RNN.md","updated_at":"2026-12-13"},
+  {"id":"neural-questions","title":"Doubts and Open Questions","excerpt":"A working collection of conceptual questions discovered during experiments.","category":"Research Log","tags":["Questions","Learning","Review"],"source_path":"experiment/docs/Doubts.md","updated_at":"2026-12-13"},
+  {"id":"reference-index","title":"Reference Index","excerpt":"Documentation links for pandas, NumPy, scikit-learn, and PyTorch.","category":"References","tags":["Documentation","Libraries"],"source_path":"experiment/docs/reference_index.md","updated_at":"2026-12-13"}
+]
