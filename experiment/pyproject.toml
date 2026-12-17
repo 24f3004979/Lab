@@ -10,6 +10,7 @@ dependencies = [
     "gradio>=6.33.0",
     "ipykernel>=7.4.0",
     "ipywidgets>=8.1.9",
+    "joblib>=1.6.0",
     "kagglehub>=1.0.3",
     "manim>=0.22.1",
     "matplotlib>=3.11.2",

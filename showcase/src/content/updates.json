@@ -1,0 +1,7 @@
+[
+  {"date":"2026-12-13","title":"Repository-wide update","description":"Notebook and experiment work was updated across sentiment, NLP, and project exploration.","category":"Repository","related":"Lab notebooks"},
+  {"date":"2026-12-13","title":"LSTM sentiment analysis notebook added","description":"A sentiment analysis notebook and trained LSTM artifact were added.","category":"Experiment","related":"sentiment-sequence"},
+  {"date":"2026-12-13","title":"Sentiment sequence experiments updated","description":"RNN and LSTM work continued around text and sequence modeling.","category":"Research","related":"sentiment-analysis"},
+  {"date":"2026-12-10","title":"Digit classification project added","description":"A digit classifier notebook and extracted pipeline artifact were documented.","category":"Model","related":"digit-recognition"},
+  {"date":"2026-12-06","title":"RNN network work recorded","description":"Recurrent-network experimentation continued across sequence examples.","category":"Experiment","related":"stock-rnn-lstm"}
+]
