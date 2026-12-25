@@ -8,3 +8,8 @@ __pycache__
 .pth
 *.pth
 *.pth
+.jupyter/
+.ipynb_checkpoints/
+.DS_Store
+.env
+
