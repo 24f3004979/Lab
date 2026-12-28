@@ -1,15 +1,28 @@
-data/
-media/
-.venv
+# Local environments and credentials
+.venv/
+**/.venv/
 .env
-.config
-.jupyter
-__pycache__
-.pth
-*.pth
-*.pth
+.env.*
+!.env.example
+.config/
 .jupyter/
-.ipynb_checkpoints/
-.DS_Store
-.env
 
+# Python and notebook-generated files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local data and generated model artifacts
+experiment/data/
+experiment/models/
+experiment/**/*.pth
+experiment/**/*.pt
+experiment/**/*.ckpt
+experiment/**/*.pkl
+experiment/**/*.joblib
+media/
+
+# Common editor and operating-system files
+.DS_Store
+.idea/
+.vscode/

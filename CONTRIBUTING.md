@@ -1,59 +1,34 @@
-Contributing to LAB
+# Contributing to LAB
 
-Thank you for your interest in contributing to LAB! Whether you are adding a new machine learning experiment notebook, improving reference materials, or building features in the showcase app, your contributions are welcome.
+Thanks for helping improve LAB. The repository is centered on machine-learning experiments, foundations, and documentation.
 
-Repository Structure
+## Team workflow
 
-• experiment/ — Jupyter notebooks covering ML fundamentals, reference notes, and hands-on problem-solving projects.
-• showcase/ — Interactive web module bundled with the project.
+1. Agree on the goal in a GitHub Issue. Keep the task focused and include how the result will be checked.
+2. Create a branch from an up-to-date `main`, such as `feat/translation-transformer` or `docs/notebook-setup`.
+3. Make focused commits and push the branch to this repository if you have Write access. Collaborators can contribute directly; outside contributors can use a fork.
+4. Open a pull request into `main`, link the Issue, describe the change, and record the commands or notebook steps used to validate it.
+5. Request a review from another collaborator. Resolve review threads and merge only after the required checks pass.
 
-Getting Started
+Do not develop directly on `main`. Keep pull requests small enough for a teammate to review, and coordinate before editing the same notebook.
 
-1. Fork the repository on GitHub and clone your fork locally:bash
-git clone https://github.com<your-username>/Lab.git
-cd Lab
-Use code with caution.
-2. Create a new branch for your work:bash
-git checkout -b feat/your-feature-name
-Use code with caution.
+## Experiment contributions
 
-Development Setup
+- Explain the question, method, data source, and limitations in notebook Markdown.
+- Keep notebooks reproducible: state required packages, random seeds where appropriate, and how to obtain data.
+- Do not commit raw datasets, trained weights, generated caches, credentials, or bulky notebook outputs. Link to an approved source and document its version, license, and retrieval steps instead.
+- Never claim benchmark results without describing the data split, metric, and run configuration.
 
+## Local checks
 
-Working on showcase/
+From the repository root, validate notebook structure with:
 
-Ensure you have uv and Node.js installed, then install dependencies and start the dev server:
-bash
-cd showcase
-uv sync
-npm install
-npm run dev
-Use code with caution.
+```bash
+python scripts/validate_notebooks.py
+```
 
-Working on experiment/ Notebooks
+For notebook changes, also run the notebook from a fresh kernel when its data and compute requirements permit, and note any steps that could not be reproduced.
 
-• Launch Jupyter or your preferred notebook editor from the repository root.
-• Keep notebooks structured with clear Markdown explanations, reference links, and reproducible code cells.
+## Pull requests and branch protection
 
-Contribution Guidelines
-
-
-Jupyter Notebooks (experiment/)
-
-• Clear outputs before committing: Strip bulky cell outputs (especially large plots or logs) unless they are essential for demonstrating a visual result.
-• Run top-to-bottom: Restart the kernel and run all cells from start to finish before submitting to ensure there are no hidden state errors.
-• Avoid large datasets: Do not commit large raw datasets or model weights directly to the repository—link to external sources or use lightweight sample data instead.
-
-Showcase Module (showcase/)
-
-• Keep changes modular and test that npm run dev builds and runs cleanly without errors.
-• Never commit .env files, API keys, or local credentials.
-
-Commit Messages & Pull Requests
-
-• Write clear, descriptive commit messages (e.g., feat: add linear regression notebook, fix: resolve showcase build warning).
-• Open a Pull Request against the main branch with a brief summary of what you added or changed.
-
-Questions or Ideas?
-
-If you want to propose a new experiment or report an issue, feel free to open an Issue on GitHub before starting major work.
+See [docs/COLLABORATION.md](docs/COLLABORATION.md) for branch naming, review expectations, and recommended settings to protect `main`.
