@@ -1,11 +1,19 @@
-# TODO
+# Research and maintenance backlog
 
-+ relative path fix required at project sheets
-+ documentation formating required
-+ Adding more language elements with translation module
-+ Upgraded transformer based implementation is required in translation module
-+ Have to streamline the workflow for benchmarking and modularity of harness
-+ launch pad ideation [ A place for realworld shipping link ] - backend service connections
+## Experiment quality
 
+- Fix hard-coded local paths in project notebooks and use repository-relative or configurable data paths.
+- Review notebook prose and organize cells so the research question, method, results, and limitations are clear.
+- Audit the translation experiment's data pipeline, then compare its attention-based baseline with a small Transformer using a fixed split and documented metrics.
+- Establish repeatable evaluation harnesses before making benchmark claims.
 
-Future serious upgrades would take launch pad into picture for shipping the experimental models to real world user through back-end connection running from lab experiements.
+## Repository maintenance
+
+- Reduce the shared Python environment only after checking which dependencies each notebook actually uses.
+- Document dataset sources, licenses, versions, and retrieval steps for experiments that need external data.
+- Keep model checkpoints, caches, datasets, and deployment artifacts outside Git.
+
+## Future launchpad
+
+- Design a separate launchpad component made of independently deployable services. Define artifact metadata and API contracts before implementation.
+- Ensure deployment consumes versioned artifacts and never executes research notebooks.
